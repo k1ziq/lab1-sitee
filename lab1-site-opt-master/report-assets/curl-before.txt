@@ -1,0 +1,19 @@
+### ДО (lab1-site, исходный сервер)
+$ curl -sI -H 'Accept-Encoding: gzip' http://localhost:3000/css/styles.css
+HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Cache-Control: no-store
+Content-Length: 189775
+Content-Type: text/css; charset=utf-8
+Last-Modified: Mon, 07 Dec 2026 05:59:48 GMT
+
+
+$ curl -sI -H 'Accept-Encoding: gzip' http://localhost:3000/
+HTTP/1.1 200 OK
+Accept-Ranges: bytes
+Cache-Control: no-store
+Content-Length: 3679
+Content-Type: text/html; charset=utf-8
+Last-Modified: Mon, 07 Dec 2026 05:59:47 GMT
+
+

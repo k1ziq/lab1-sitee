@@ -1,0 +1,36 @@
+{
+ "runs": [
+  {
+   "requests": 9,
+   "kb": 34.212890625,
+   "load": 1.035300000000745,
+   "cls": 0,
+   "longTasks": 0,
+   "tbtApprox": 0
+  },
+  {
+   "requests": 9,
+   "kb": 34.212890625,
+   "load": 1.0304000000003726,
+   "cls": 0,
+   "longTasks": 0,
+   "tbtApprox": 0
+  },
+  {
+   "requests": 9,
+   "kb": 34.212890625,
+   "load": 1.030199999999255,
+   "cls": 0,
+   "longTasks": 0,
+   "tbtApprox": 0
+  }
+ ],
+ "median": {
+  "requests": 9,
+  "kb": 34.212890625,
+  "load": 1.0304000000003726,
+  "cls": 0,
+  "longTasks": 0,
+  "tbtApprox": 0
+ }
+}
